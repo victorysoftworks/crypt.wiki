@@ -1,0 +1,1 @@
+The `config.yml` file defines your adventure's metadata and game configuration data.
