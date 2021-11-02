@@ -20,6 +20,7 @@ The `config.yml` file defines your adventure's metadata and game configuration d
 |`lightOffMessage`|Message to show when the player's light source turns off|
 |`lowLightRemainingMessage`|Message to show when the player's light source is running low|
 |`darkAreaDescription`|Area description to use when the player is in darkness|
+|`darknessDeathMessage`|Message to show when the player attempts to move while in darkness|
 |`ambientChance`|Percent chance each turn an area will show one of its ambient descriptions, chosen randomly|
 |`gameOverMessage`|Message to show when the player loses the game|
 |`victoryMessage`|Message to show when the player wins the game|
@@ -45,6 +46,7 @@ lightOnMessage: Your ankh glows in the darkness.
 lightOffMessage: Your ankh dims itself.
 lowLightRemainingMessage: The magic of your ankh of light grows faint.
 darkAreaDescription: It is pitch black. You are likely to fall into a pit.
+darknessDeathMessage: You stumble into a pit lined with poison-tipped spikes!
 ambientChance: 10
 gameOverMessage: You died.
 victoryMessage: Victory achieved! The power of the Mother Witch is yours!
