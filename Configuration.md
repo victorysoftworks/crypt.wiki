@@ -2,7 +2,7 @@ The `config.yml` file defines your adventure's metadata and game configuration d
 
 |Key|Description|
 |-|-|
-|`id`|Adventure ID, which must be all lowercase letters|
+|`id`|Adventure ID, which must be all lowercase letters and dashes|
 |`name`|Adventure name in title case|
 |`description`|One-sentence description of the adventure with period at the end|
 |`author`|Name of adventure author(s)|
