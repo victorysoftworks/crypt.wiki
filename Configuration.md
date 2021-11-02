@@ -13,8 +13,8 @@ The `config.yml` file defines your adventure's metadata and game configuration d
 |`color`|Default terminal color, either `green` or `amber`|
 |`maxScore`|Maximum number of points the player can potentially earn in the adventure|
 |`startingArea`|ID of the area in which the player starts the adventure—area must be defined in `areas.yml`|
-|`startingItems`|Array of item IDs representing the player's starting inventory—items must be defined in `items.yml`; use `[]` if player starts with no items|
-|`startingTags`|Array of [tags](https://github.com/victorysoftworks/crypt/wiki/Tags) the player starts the adventure with; use `[]` if player starts with no tags|
+|`startingItems`|Array of item IDs representing the player's starting inventory—items must be defined in `items.yml`. Use `[]` if player starts with no items.|
+|`startingTags`|Array of [tags](https://github.com/victorysoftworks/crypt/wiki/Tags) the player starts the adventure with. Use `[]` if player starts with no tags.|
 |`light`|Turns of light the player starts the game with|
 |`lightOnMessage`|Message to show when the player's light source turns on|
 |`lightOffMessage`|Message to show when the player's light source turns off|
