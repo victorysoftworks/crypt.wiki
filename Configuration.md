@@ -21,3 +21,29 @@ The `config.yml` file defines your adventure's metadata and game configuration d
 |`ambientChance`|Percent chance each turn an area will show one of its ambient descriptions, chosen randomly|
 |`gameOverMessage`|Message to show when the player loses the game|
 |`victoryMessage`|Message to show when the player wins the game|
+
+## Example
+
+```yaml
+id: crypt
+name: Colossal Crypt Adventure
+description: Descend into a vast necropolis in search of occult artifacts that will make you a sorceress of unrivaled power.
+author: Victory Softworks
+version: 1.0.0
+year: 1977
+color: green
+maxScore: 350
+startingArea: barrow-entrance
+startingItems:
+  - crow-skull
+  - onyx-ring
+startingTags: []
+light: 10000
+lightOnMessage: Your ankh glows in the darkness.
+lightOffMessage: Your ankh dims itself.
+lowLightRemainingMessage: The magic of your ankh of light grows faint.
+darkAreaDescription: It is pitch black. You are likely to fall into a pit.
+ambientChance: 10
+gameOverMessage: You died.
+victoryMessage: Victory achieved! The power of the Mother Witch is yours!
+```
