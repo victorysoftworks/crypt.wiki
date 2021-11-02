@@ -1,4 +1,4 @@
-To make a new adventure to play with the Colossal Crypt Adventure engine, you'll need to create the following data files and bundle them into a `.zip` file:
+To make a new adventure to play with the Colossal Crypt Adventure engine, you'll need to create the following [YAML](https://www.cloudbees.com/blog/yaml-tutorial-everything-you-need-get-started) files and bundle them into a `.zip` file:
 
 - `config.yml`
 - `areas.yml`
