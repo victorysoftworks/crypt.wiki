@@ -1,5 +1,7 @@
 The `config.yml` file defines your adventure's metadata and game configuration data.
 
+## Data Fields
+
 |Key|Description|
 |-|-|
 |`id`|Adventure ID, which must be all lowercase letters and dashes|
