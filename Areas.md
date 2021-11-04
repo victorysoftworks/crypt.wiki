@@ -50,4 +50,12 @@ The `areas.yml` file defines the areas in your game world and the relationships 
         repeat: A trap door leading down is set into the dirt.
       locked: true
       lockedMessage: The trap door is barred from the other side.
+
+###############################################################################
+# 2. Barrow Mound
+###############################################################################
+
+- id: barrow-mound
+  name: Barrow Mound
+  # etc ...
 ```
