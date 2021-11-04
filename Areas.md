@@ -14,8 +14,8 @@ The `areas.yml` file defines the areas in your game world and the relationships 
 |`ambience`|Array of one-sentence ambient descriptions shown at random to the player. The chance an ambient description will be shown is defined in `config.yml`. Ambient descriptions should be limited to intangible details (sounds, scents, taste), or distant/fleeting events—the player should not be confused into thinking that there is something new to be interacted with in the area. Aim for 2-3 ambient descriptions per area, more for areas the player must pass through regularly.|
 |`exits`|Defines the area's exits. Valid directions are `exits.north`, `exits.south`, `exits.east`, `exits.west`, `exits.up`, and `exits.down`.|
 |`exits.[direction].destination`|ID of area to which the exit leads. This area must be defined in `areas.yml`.|
-|`exits.[direction].description.initial`|As `description.initial`|
-|`exits.[direction].description.repeat`|As `description.repeat`|
+|`exits.[direction].description.initial`|As `description.initial`. Be sure to always include the cardinal direction in an exit's description so the player knows what command to type.|
+|`exits.[direction].description.repeat`|As `description.repeat`. Be sure to always include the cardinal direction in an exit's description so the player knows what command to type.|
 |`exits.[direction].locked`|**Optional**. If true, the player cannot pass through the exit. If she tries to move in the exit's direction, she will be shown the message defined in `lockedMessage`.|
 |`exits.[direction].locked`|Required if `locked` is `true`. Message to show the player when she tries to move through the locked exit.|
 
@@ -46,8 +46,8 @@ The `areas.yml` file defines the areas in your game world and the relationships 
     down:
       destination: catacombs-landing
       description:
-        initial: An iron trap door is set into the dirt covered by thorny black vines.
-        repeat: A trap door is set into the dirt.
+        initial: An iron trap door leading down is set into the dirt covered by thorny black vines.
+        repeat: A trap door leading down is set into the dirt.
       locked: true
       lockedMessage: The trap door is barred from the other side.
 ```
