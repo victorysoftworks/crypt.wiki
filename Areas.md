@@ -13,6 +13,11 @@ The `areas.yml` file defines the areas in your game world and the relationships 
 |`decoration`|**Optional**. Array of nouns representing mundane objects in the area the player can inspect (but not take). These nouns typically appear in the area description and the player will likely try to interact with them, but are not significant enough to be represented as actual props or items. Using decoration nouns can help the world feel more reactive to the player and cut down on immersion-breaking `Unknown command`/`There's nothing like that here` messages. If the player uses the `LOOK [NOUN]` command, she will get a message saying `You don't notice anything remarkable`. If she tries the `TAKE [NOUN]` command, she will get a message saying `You feel like this won't help you on your journey`. If she tries to apply a verb to one of the nouns, like `KICK [NOUN]`, she will get that same message. These messages can be configured in `config.yml`.|
 |`ambience`|Array of one-sentence ambient descriptions shown at random to the player. The chance an ambient description will be shown is defined in `config.yml`. Ambient descriptions should be limited to intangible details (sounds, scents, taste), or distant/fleeting events—the player should not be confused into thinking that there is something new to be interacted with in the area. Aim for 2-3 ambient descriptions per area, more for areas the player must pass through regularly.|
 |`exits`|Defines the area's exits. Valid directions are `exits.north`, `exits.south`, `exits.east`, `exits.west`, `exits.up`, and `exits.down`.|
+|`exits.[direction].destination`|ID of area to which the exit leads. This area must be defined in `areas.yml`.|
+|`exits.[direction].description.initial`|As `description.initial`|
+|`exits.[direction].description.repeat`|As `description.repeat`|
+|`exits.[direction].locked`|**Optional**. If true, the player cannot pass through the exit. If she tries to move in the exit's direction, she will be shown the message defined in `lockedMessage`.|
+|`exits.[direction].locked`|Required if `locked` is `true`. Message to show the player when she tries to move through the locked exit.|
 
 ## Example
 
