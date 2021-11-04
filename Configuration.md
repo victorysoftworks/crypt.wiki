@@ -12,7 +12,7 @@ The `config.yml` file defines your adventure's metadata and game configuration d
 |`year`|Adventure release year|
 |`color`|Default terminal color, either `green` or `amber`|
 |`maxScore`|Maximum number of points the player can potentially earn in the adventure|
-|`startingArea`|ID of the area in which the player starts the adventure—area must be defined in `areas.yml`|
+|`startingArea`|ID of the area in which the player starts the adventure—area must be defined in [`areas.yml`](https://github.com/victorysoftworks/crypt/wiki/Areas)|
 |`startingItems`|Array of item IDs representing the player's starting inventory—items must be defined in `items.yml`. Use `[]` if player starts with no items.|
 |`startingTags`|Array of [tags](https://github.com/victorysoftworks/crypt/wiki/Tags) the player starts the adventure with. Use `[]` if player starts with no tags.|
 |`light`|Turns of light the player starts the game with|
@@ -22,7 +22,7 @@ The `config.yml` file defines your adventure's metadata and game configuration d
 |`darkAreaDescription`|Area description to use when the player is in darkness|
 |`darknessDeathMessage`|Message to show when the player attempts to move while in darkness|
 |`ambientChance`|Percent chance each turn an area will show one of its ambient descriptions, chosen randomly|
-|`lookDecorationMessage`|Message to show when the player uses the `LOOK` command with one of an area's [decorative nouns](https://github.com/victorysoftworks/crypt/wiki/Configuration#data-fields)|
+|`lookDecorationMessage`|Message to show when the player uses the `LOOK` command with one of an area's [decorative nouns](https://github.com/victorysoftworks/crypt/wiki/Areas#data-fields)|
 |`interactDecorationMessage`|Message to show when the player tries to take or interact with one of an area's decorative nouns|
 |`gameOverMessage`|Message to show when the player loses the game|
 |`victoryMessage`|Message to show when the player wins the game|
