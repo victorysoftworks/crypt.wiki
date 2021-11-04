@@ -7,6 +7,9 @@ The `areas.yml` file defines the areas in your game world and the relationships 
 |Key|Description|
 |-|-|
 |`id`|Area ID, which must be all lowercase letters and dashes|
+|`name`|Area name in title case. This name appears at the top of the terminal when the player is in the area.|
+|`description.initial`|The description to be shown to the player the first time she enters an area. This description is not shown again unless the player uses the `LOOK` command or the room's `visited` status is reset by a game event.|
+|`description.repeat`|A shorter description to be shown to the player on subsequent visits to the area|
 
 ## Example
 
