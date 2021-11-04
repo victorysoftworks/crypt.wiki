@@ -29,6 +29,8 @@ The `areas.yml` file defines the areas in your game world and the relationships 
 
 - id: barrow-entrance
   name: Barrow Entrance
+  tags:
+    - desecrated
   description:
     initial: The barrow entrance is dark and damp. Cobwebs drift on the chilly breeze.
     repeat: The barrow entrance is dark and damp.
