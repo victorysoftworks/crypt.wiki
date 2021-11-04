@@ -22,7 +22,7 @@ The `config.yml` file defines your adventure's metadata and game configuration d
 |`darkAreaDescription`|Area description to use when the player is in darkness|
 |`darknessDeathMessage`|Message to show when the player attempts to move while in darkness|
 |`ambientChance`|Percent chance each turn an area will show one of its ambient descriptions, chosen randomly|
-|`lookDecorationMessage`|Message to show when the player uses the `LOOK` command with one of an area's [decorative nouns]()|
+|`lookDecorationMessage`|Message to show when the player uses the `LOOK` command with one of an area's [decorative nouns](https://github.com/victorysoftworks/crypt/wiki/Configuration#data-fields)|
 |`interactDecorationMessage`|Message to show when the player tries to take or interact with one of an area's decorative nouns|
 |`gameOverMessage`|Message to show when the player loses the game|
 |`victoryMessage`|Message to show when the player wins the game|
