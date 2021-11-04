@@ -9,6 +9,7 @@ The `areas.yml` file defines the areas in your game world and the relationships 
 |`id`|Area ID, which must be all lowercase letters and dashes|
 |`name`|Area name in title case. This name appears at the top of the terminal when the player is in the area.|
 |`tags`|**Optional**. Array of [tags](https://github.com/victorysoftworks/crypt/wiki/Tags) the area starts the game with.|
+|`light`|Set to `true` if the area is lit; `false` otherwise|
 |`description.initial`|The description to be shown to the player the first time she enters an area. This description is not shown again unless the player uses the `LOOK` command or the room's `visited` status is reset by a game event.|
 |`description.repeat`|A shorter description to be shown to the player on subsequent visits to the area|
 |`decoration`|**Optional**. Array of nouns representing mundane objects in the area the player can inspect (but not take). These nouns typically appear in the area description and the player will likely try to interact with them, but are not significant enough to be represented as actual props or items. Using decoration nouns can help the world feel more reactive to the player and cut down on immersion-breaking `Unknown command`/`There's nothing like that here` messages. If the player uses the `LOOK [NOUN]` command, she will get a message saying `You don't notice anything remarkable`. If she tries the `TAKE [NOUN]` command, she will get a message saying `You feel like this won't help you on your journey`. If she tries to apply a verb to one of the nouns, like `KICK [NOUN]`, she will get that same message. These messages can be configured in `config.yml`.|
@@ -31,6 +32,7 @@ The `areas.yml` file defines the areas in your game world and the relationships 
   name: Barrow Entrance
   tags:
     - desecrated
+  light: true
   description:
     initial: The barrow entrance is dark and damp. Cobwebs drift on the chilly breeze.
     repeat: The barrow entrance is dark and damp.
