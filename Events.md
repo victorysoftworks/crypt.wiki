@@ -10,6 +10,8 @@
 
 ## Conditions
 
+All conditions can be negated with `not-`.
+
 - `player-at`
 - `player-in-darkness`
 - `player-has-item`
