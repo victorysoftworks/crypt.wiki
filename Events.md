@@ -23,3 +23,4 @@
 - `prop-at`
 - `prop-has-tag`
 - `random-chance`
+- `command-used`
