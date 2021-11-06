@@ -59,7 +59,9 @@
 - `replace-prop`
 - `set-area-description`
 - `set-area-name`
+- `set-item-description`
 - `set-item-name`
+- `set-prop-description`
 - `set-prop-name`
 - `unlock-exit`
 - `victory`
