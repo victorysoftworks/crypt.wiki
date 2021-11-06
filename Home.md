@@ -4,4 +4,4 @@ To make a new adventure to play with the Colossal Crypt Adventure engine, you'll
 - [`areas.yml`](https://github.com/victorysoftworks/crypt/wiki/Areas)
 - `props.yml`
 - `items.yml`
-- `events.yml`
+- [`events.yml`](https://github.com/victorysoftworks/crypt/wiki/Events)
