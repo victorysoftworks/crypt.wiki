@@ -45,6 +45,7 @@
 - `light-up-area`
 - `lock-exit`
 - `mark-area-unvisited`
+- `mark-input-handled`
 - `move-item`
 - `move-player`
 - `move-prop`
