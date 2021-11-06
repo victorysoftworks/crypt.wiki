@@ -24,3 +24,36 @@
 - `prop-has-tag`
 - `random-chance`
 - `command-used`
+
+## Effects
+
+- `print-message`
+- `move-player`
+- `move-item`
+- `move-prop`
+- `create-area`
+- `create-item`
+- `create-prop`
+- `destroy-area`
+- `destroy-item`
+- `destroy-prop`
+- `replace-area`
+- `replace-item`
+- `replace-prop`
+- `add-player-tag`
+- `add-area-tag`
+- `add-item-tag`
+- `add-prop-tag`
+- `remove-player-tag`
+- `remove-area-tag`
+- `remove-item-tag`
+- `remove-prop-tag`
+- `award-points`
+- `deduct-points`
+- `lock-exit`
+- `unlock-exit`
+- `create-exit`
+- `remove-exit`
+- `replace-exit`
+- `defeat`
+- `victory`
